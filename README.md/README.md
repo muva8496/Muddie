@@ -94,4 +94,3 @@ Fastest vs slowest growing counties by revenue.
 
 ---
 
-**Prepared with Grok** — Data Analysis & Strategic Visualization
